@@ -1,12 +1,14 @@
-import { Component, signal } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { ThemeService } from './core/services/theme.service';
+import { CfConfirmDialogComponent, CfToastComponent } from './shared';
 
 @Component({
-  imports: [RouterOutlet],
+  imports: [RouterOutlet, CfToastComponent, CfConfirmDialogComponent],
   selector: 'app-root',
-  styleUrl: './app.css',
+  styleUrl: './app.scss',
   templateUrl: './app.html',
 })
 export class App {
-  protected readonly title = signal('crm-frontend');
+  protected readonly theme = inject(ThemeService);
 }

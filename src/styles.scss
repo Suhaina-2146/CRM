@@ -1,0 +1,284 @@
+/* ==========================================================================
+   ConnectFlow CRM Design System Tokens
+   Dark-first enterprise SaaS visual language with Light mode contrast tuning.
+   Bootstrap 5 Grid & Utilities are loaded in angular.json (no stock Bootstrap UI).
+   ========================================================================== */
+
+:root,
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg-base: #060A18;
+  --bg-surface: #0C1226;
+  --bg-elevated: #121A33;
+  --bg-hover: rgba(255, 255, 255, 0.045);
+
+  --border: rgba(148, 163, 184, 0.12);
+  --border-strong: rgba(148, 163, 184, 0.24);
+
+  --text-primary: #F1F5F9;
+  --text-secondary: #94A3B8;
+  --text-muted: #64748B;
+
+  --primary: #3B6FFF;
+  --primary-hover: #5A87FF;
+  --primary-soft: rgba(59, 111, 255, 0.14);
+
+  --accent: #22D3EE;
+  --accent-soft: rgba(34, 211, 238, 0.14);
+
+  --success: #10B981;
+  --success-soft: rgba(16, 185, 129, 0.14);
+
+  --warning: #F59E0B;
+  --warning-soft: rgba(245, 158, 11, 0.15);
+
+  --danger: #F43F5E;
+  --danger-soft: rgba(244, 63, 94, 0.15);
+
+  --info: #8B5CF6;
+  --info-soft: rgba(139, 92, 246, 0.15);
+
+  --neutral-soft: rgba(148, 163, 184, 0.12);
+
+  /* Signature visual language */
+  --gradient-brand: linear-gradient(135deg, #3B6FFF 0%, #22D3EE 100%);
+  --glass-bg: rgba(12, 18, 38, 0.68);
+  --glass-border: rgba(148, 163, 184, 0.16);
+  --backdrop-blur: blur(16px);
+  --backdrop-scrim: rgba(3, 6, 16, 0.72);
+
+  --shadow-card: 0 8px 30px rgba(0, 0, 0, 0.25);
+  --shadow-elevated: 0 18px 48px rgba(0, 0, 0, 0.45);
+  --focus-ring: 0 0 0 3px rgba(34, 211, 238, 0.35);
+
+  --shell-dot-color: rgba(148, 163, 184, 0.08);
+  --shell-glow: radial-gradient(circle at 18% 0%, rgba(59, 111, 255, 0.14), transparent 46%),
+    radial-gradient(circle at 86% 10%, rgba(34, 211, 238, 0.08), transparent 42%);
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+
+  --bg-base: #F4F7FC;
+  --bg-surface: #FFFFFF;
+  --bg-elevated: #FFFFFF;
+  --bg-hover: rgba(15, 23, 42, 0.04);
+
+  --border: rgba(15, 23, 42, 0.08);
+  --border-strong: rgba(15, 23, 42, 0.16);
+
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --text-muted: #94A3B8;
+
+  --primary: #2D5BFF;
+  --primary-hover: #1E46E0;
+  --primary-soft: rgba(45, 91, 255, 0.1);
+
+  --accent: #0891B2;
+  --accent-soft: rgba(8, 145, 178, 0.1);
+
+  --success: #059669;
+  --success-soft: rgba(5, 150, 105, 0.1);
+
+  --warning: #D97706;
+  --warning-soft: rgba(217, 119, 6, 0.11);
+
+  --danger: #E11D48;
+  --danger-soft: rgba(225, 29, 72, 0.1);
+
+  --info: #7C3AED;
+  --info-soft: rgba(124, 58, 237, 0.1);
+
+  --neutral-soft: rgba(15, 23, 42, 0.06);
+
+  --gradient-brand: linear-gradient(135deg, #3B6FFF 0%, #22D3EE 100%);
+  --glass-bg: rgba(255, 255, 255, 0.72);
+  --glass-border: rgba(15, 23, 42, 0.1);
+  --backdrop-blur: blur(16px);
+  --backdrop-scrim: rgba(15, 23, 42, 0.35);
+
+  --shadow-card: 0 8px 30px rgba(15, 23, 42, 0.08);
+  --shadow-elevated: 0 20px 50px rgba(15, 23, 42, 0.14);
+  --focus-ring: 0 0 0 3px rgba(8, 145, 178, 0.28);
+
+  --shell-dot-color: rgba(15, 23, 42, 0.055);
+  --shell-glow: radial-gradient(circle at 18% 0%, rgba(59, 111, 255, 0.07), transparent 46%),
+    radial-gradient(circle at 86% 10%, rgba(34, 211, 238, 0.06), transparent 42%);
+}
+
+/* Scales & Typography */
+:root {
+  --font-heading: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  --radius-control: 8px;
+  --radius-card: 12px;
+  --radius-panel: 16px;
+  --radius-pill: 999px;
+
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-base: 14px;
+  --text-md: 16px;
+  --text-lg: 20px;
+  --text-xl: 24px;
+  --text-2xl: 32px;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --motion-fast: 150ms var(--ease-out);
+  --motion-panel: 250ms var(--ease-out);
+
+  --sidebar-width: 260px;
+  --sidebar-collapsed: 76px;
+  --header-height: 64px;
+
+  --z-header: 30;
+  --z-sidebar: 40;
+  --z-dropdown: 60;
+  --z-modal: 100;
+  --z-toast: 120;
+  --z-command: 140;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  overflow-x: hidden;
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: 1.5;
+  color: var(--text-primary);
+  background-color: var(--bg-base);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+  transition: color var(--motion-fast);
+}
+
+a:hover {
+  color: var(--primary-hover);
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.cf-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.cf-shell-bg {
+  background-color: var(--bg-base);
+  background-image:
+    var(--shell-glow),
+    radial-gradient(var(--shell-dot-color) 1px, transparent 1px);
+  background-size: 100% 100%, 24px 24px;
+  background-attachment: fixed;
+}
+
+.cf-glass {
+  background: var(--glass-bg);
+  backdrop-filter: var(--backdrop-blur);
+  -webkit-backdrop-filter: var(--backdrop-blur);
+  border: 1px solid var(--glass-border);
+}
+
+/* Visible Focus Ring (Cyan) */
+:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: var(--radius-pill);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@keyframes cf-shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes cf-fade-in {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
